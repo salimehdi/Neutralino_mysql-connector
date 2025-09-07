@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>NeutralinoJs DB Extension App</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="neutralinoapp">
+      <h1>NeutralinoJs DB Connector</h1>
+      <div>
+        <label for="dbName">Database Name: </label>
+        <input type="text" id="dbName" style="width:650px;" placeholder="Enter DB Name">
+        <br />
+        <label for="dbPassword">Password: </label>
+        <input type="password" id="dbPassword" style="width:650px;" placeholder="Enter Password">
+        <br />
+        <button onclick="connectDB()">Connect to DB</button>
+        <br /><br />
+        <label for="output">Status: </label>
+        <input type="text" id="output" style="width:650px;" placeholder="Output will appear here" readonly>
+      </div>
+      <hr/>
+      <div>
+          <h2>Query Runner</h2>
+          <label for="queryInput">SQL Query:</label>
+          <br/>
+          <textarea id="queryInput" rows="4" style="width: 720px;" placeholder="E.g., SHOW DATABASES; or SELECT * FROM my_table;"></textarea>
+          <br/>
+          <button onclick="executeQuery()">Execute Query</button>
+          <br/><br/>
+          <label for="queryOutput">Query Result:</label>
+          <br/>
+          <textarea id="queryOutput" rows="10" style="width: 720px;" placeholder="Query results will appear here..." readonly></textarea>
+      </div>
+
+      <div style="margin-top: 20px;">
+        <a href="#" onclick="openDocs();">Docs</a> &middot;
+        <a href="#" onclick="openTutorial();">Tutorial</a>
+      </div>
+    </div>
+
+    <script src="js/neutralino.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
